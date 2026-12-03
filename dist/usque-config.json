@@ -1,12 +1,12 @@
 {
-  "private_key": "MHcCAQEEIIU859lTssJCAWYSxHz6AiiquVJ4ytzFkPJUvvd0sNsooAoGCCqGSM49AwEHoUQDQgAER6dqA4sl+ACsvZJLBbz+oACoPIObRwe0zPPpk953Rg/XiBokFqNr0mtS8328VI+flk7g6+IukRCuFgXkkUtdGQ==",
+  "private_key": "MHcCAQEEIDgO6O0Sls+tbg/Iqph8bSXBFs8ikKw66EJlAnWSt2DToAoGCCqGSM49AwEHoUQDQgAEr7nWzbpWHGPnLasjHtcIE+uo5gK8Du9fFmroBqSTz7Z9KSuY4nA3VOi4o/O2CkS5otIyIra/Bf6JaXxrNg51aQ==",
   "endpoint_v4": "162.159.198.2",
   "endpoint_v6": "2606:4700:103::2",
   "endpoint_h2_v4": "162.159.198.2",
   "endpoint_h2_v6": "",
   "endpoint_pub_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG\n7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==\n-----END PUBLIC KEY-----\n",
-  "id": "52943ca5-36d1-4962-b98c-bec812e06bb3",
-  "access_token": "ab29ccf5-2f69-4ef7-aa0c-f836517c77da",
+  "id": "3a169edb-4815-44a6-8fdb-f3a5e2455abe",
+  "access_token": "3d737cac-42c3-43e1-b4b3-ab5ed3be2a71",
   "ipv4": "172.16.0.2",
-  "ipv6": "2606:4700:110:8cc3:cd93:4548:661e:81a3"
+  "ipv6": "2606:4700:110:8f15:3f6a:1123:a236:b0c2"
 }
